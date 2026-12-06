@@ -1,0 +1,22 @@
+# Dependências e ambientes virtuais
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+
+# Arquivos compilados e builds
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+
+# Segredos e configurações locais
+.env
+config.local.json
+
+# Arquivos do sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
